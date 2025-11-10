@@ -1,0 +1,238 @@
+import { ChatRoom } from "./types"
+export const dummyChatRooms: ChatRoom[] = [
+  {
+    id: "room1",
+    name: "Family Group",
+    createdAt: new Date("2024-03-10T08:23:00Z"),
+    updatedAt: new Date("2024-06-01T09:10:00Z"),
+    isPrivate: false,
+    roomColor: "#FF6B1A",
+    participants: [
+      {
+        id: "user1",
+        fullName: "Alice Smith",
+        username: "alice",
+        imageUrl: "https://randomuser.me/api/portraits/women/11.jpg",
+      },
+      {
+        id: "user2",
+        fullName: "Bob Johnson",
+        username: "bobby",
+        imageUrl: "https://randomuser.me/api/portraits/men/13.jpg",
+      },
+      {
+        id: "user3",
+        fullName: "Sarah Lee",
+        username: "sarahlee",
+        imageUrl: "https://randomuser.me/api/portraits/women/21.jpg",
+      },
+    ],
+    messages: [
+      {
+        content: "Hey everyone! What's the plan for dinner tonight?",
+        senderId: "user1",
+        senderName: "Alice Smith",
+        senderPhoto: "https://randomuser.me/api/portraits/women/11.jpg",
+        chatRoomId: "room1",
+      },
+      {
+        content: "I think pizza would be great 🍕",
+        senderId: "user2",
+        senderName: "Bob Johnson",
+        senderPhoto: "https://randomuser.me/api/portraits/men/13.jpg",
+        chatRoomId: "room1",
+      },
+      {
+        content: "Sounds good to me!",
+        senderId: "user3",
+        senderName: "Sarah Lee",
+        senderPhoto: "https://randomuser.me/api/portraits/women/21.jpg",
+        chatRoomId: "room1",
+      },
+    ],
+  },
+  {
+    id: "room2",
+    name: "Work: Project Orion",
+    createdAt: new Date("2024-04-02T11:15:00Z"),
+    updatedAt: new Date("2024-06-04T13:45:00Z"),
+    isPrivate: true,
+    participants: [
+      {
+        id: "user2",
+        fullName: "Bob Johnson",
+        username: "bobby",
+        imageUrl: "https://randomuser.me/api/portraits/men/13.jpg",
+      },
+      {
+        id: "user4",
+        fullName: "Dr. Hasan Patel",
+        username: "hasanp",
+        imageUrl: "https://randomuser.me/api/portraits/men/42.jpg",
+      },
+      {
+        id: "user5",
+        fullName: "Elena Garcia",
+        username: "elena.g",
+        imageUrl: "https://randomuser.me/api/portraits/women/55.jpg",
+      },
+    ],
+    messages: [
+      {
+        content: "Reminder: client call at 2pm tomorrow.",
+        senderId: "user4",
+        senderName: "Dr. Hasan Patel",
+        senderPhoto: "https://randomuser.me/api/portraits/men/42.jpg",
+        chatRoomId: "room2",
+      },
+      {
+        content: "Got it. I'll share the latest design mockups before then.",
+        senderId: "user5",
+        senderName: "Elena Garcia",
+        senderPhoto: "https://randomuser.me/api/portraits/women/55.jpg",
+        chatRoomId: "room2",
+      },
+    ],
+  },
+  {
+    id: "room3",
+    name: "Friends: Friday Night",
+    createdAt: new Date("2024-05-09T16:55:00Z"),
+    updatedAt: new Date("2024-06-05T19:02:00Z"),
+    isPrivate: false,
+    roomColor: "#fc6f61",
+    participants: [
+      {
+        id: "user6",
+        fullName: "Daniel Wu",
+        username: "dwu",
+        imageUrl: "https://randomuser.me/api/portraits/men/66.jpg",
+      },
+      {
+        id: "user7",
+        fullName: "Priya Shah",
+        username: "priyaa",
+        imageUrl: "https://randomuser.me/api/portraits/women/41.jpg",
+      },
+      {
+        id: "user1",
+        fullName: "Alice Smith",
+        username: "alice",
+        imageUrl: "https://randomuser.me/api/portraits/women/11.jpg",
+      },
+    ],
+    messages: [
+      {
+        content: "Movie night at my place! Who's in?",
+        senderId: "user6",
+        senderName: "Daniel Wu",
+        senderPhoto: "https://randomuser.me/api/portraits/men/66.jpg",
+        chatRoomId: "room3",
+      },
+      {
+        content: "I'll bring snacks 😋",
+        senderId: "user7",
+        senderName: "Priya Shah",
+        senderPhoto: "https://randomuser.me/api/portraits/women/41.jpg",
+        chatRoomId: "room3",
+      },
+      {
+        content: "Count me in!",
+        senderId: "user1",
+        senderName: "Alice Smith",
+        senderPhoto: "https://randomuser.me/api/portraits/women/11.jpg",
+        chatRoomId: "room3",
+      },
+    ],
+  },
+  {
+    id: "room4",
+    name: "Book Club",
+    createdAt: new Date("2024-03-31T18:40:00Z"),
+    updatedAt: new Date("2024-06-03T20:00:00Z"),
+    isPrivate: false,
+    // fairy blue
+    roomColor: "#59c3c3",
+    participants: [
+      {
+        id: "user5",
+        fullName: "Elena Garcia",
+        username: "elena.g",
+        imageUrl: "https://randomuser.me/api/portraits/women/55.jpg",
+      },
+      {
+        id: "user3",
+        fullName: "Sarah Lee",
+        username: "sarahlee",
+        imageUrl: "https://randomuser.me/api/portraits/women/21.jpg",
+      },
+      {
+        id: "user8",
+        fullName: "Amir Nasser",
+        username: "amirn",
+        imageUrl: "https://randomuser.me/api/portraits/men/76.jpg",
+      },
+    ],
+    messages: [
+      {
+        content: "Next book suggestion: 'The Midnight Library'? ",
+        senderId: "user5",
+        senderName: "Elena Garcia",
+        senderPhoto: "https://randomuser.me/api/portraits/women/55.jpg",
+        chatRoomId: "room4",
+      },
+      {
+        content: "Love that book! Let's do it.",
+        senderId: "user8",
+        senderName: "Amir Nasser",
+        senderPhoto: "https://randomuser.me/api/portraits/men/76.jpg",
+        chatRoomId: "room4",
+      },
+      {
+        content: "Agreed! Meeting this Sunday at 7pm?",
+        senderId: "user3",
+        senderName: "Sarah Lee",
+        senderPhoto: "https://randomuser.me/api/portraits/women/21.jpg",
+        chatRoomId: "room4",
+      },
+    ],
+  },
+  {
+    id: "room5",
+    name: "Gym Buddies",
+    createdAt: new Date("2024-02-20T07:05:00Z"),
+    updatedAt: new Date("2024-06-03T06:08:00Z"),
+    isPrivate: true,
+    roomColor: "#f9a8d4",
+    participants: [
+      {
+        id: "user2",
+        fullName: "Bob Johnson",
+        username: "bobby",
+        imageUrl: "https://randomuser.me/api/portraits/men/13.jpg",
+      },
+      {
+        id: "user6",
+        fullName: "Daniel Wu",
+        username: "dwu",
+        imageUrl: "https://randomuser.me/api/portraits/men/66.jpg",
+      },
+    ],
+    messages: [
+      {
+        content: "Leg day or chest day today? 💪",
+        senderId: "user2",
+        senderName: "Bob Johnson",
+        senderPhoto: "https://randomuser.me/api/portraits/men/13.jpg",
+        chatRoomId: "room5",
+      },
+      {
+        content: "Let’s go for chest and try that new routine!",
+        senderId: "user6",
+        senderName: "Daniel Wu",
+        senderPhoto: "https://randomuser.me/api/portraits/men/66.jpg",
+        chatRoomId: "room5",
+      },
+    ],
+  },
+]
