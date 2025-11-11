@@ -1,50 +1,63 @@
-# Welcome to your Expo app 👋
+<p align="center">
+  <img src="https://reactnative.dev/img/header_logo.svg" alt="React Native Logo" height="100" />
+  <img src="https://github.com/expo/expo/raw/main/.github/resources/banner.png" alt="Expo Logo" height="100" style="margin-left: 20px;" />
+</p>
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# Simple Chat App
 
-## Get started
+This is a simple chat app built to learn React Native. It features modern UI with custom and cool buttons, inspired by open-source (OSS) projects.
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- Real-time chat UI
+- Beautiful custom buttons
+- Modern design principles
+- Passkey/passcode management
+- Profile and account management
 
-2. Start the app
+## Stack
 
-   ```bash
-   npx expo start
-   ```
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/React%20Native-v0.74.x-61DAFB?style=flat-square&logo=react" alt="React Native" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Expo-v54.0.23-000020?style=flat-square&logo=expo" alt="Expo" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/TypeScript-v5.9.2-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Clerk-Auth%20%26%20Passkeys-6C47FF?style=flat-square&logo=clerk" alt="Clerk" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Expo%20Router-v6.0.14-7C3AED?style=flat-square&logo=expo" alt="Expo Router" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/UI-Custom%20Components-00BFFF?style=flat-square&logo=react" alt="Custom UI" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>React Native</b></td>
+    <td align="center"><b>Expo</b></td>
+    <td align="center"><b>TypeScript</b></td>
+    <td align="center"><b>Clerk</b></td>
+    <td align="center"><b>Expo Router</b></td>
+    <td align="center"><b>Custom UI</b></td>
+  </tr>
+</table>
 
-In the output, you'll find options to open the app in a
+## Getting Started
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1. Clone the repo
+2. Run `npm install`
+3. Start the project with `npx expo start`
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Why?
 
-## Get a fresh project
+This project was made to learn React Native while exploring how to build chat UIs and cool, reusable buttons—similar to those found in OSS projects.
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<p align="center"><i>Made with ❤️ using React Native by <strong>TBRS</strong></i></p>
