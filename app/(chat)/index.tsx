@@ -16,11 +16,17 @@ export default function Index() {
   useEffect(() => {
     fetchChatRooms()
   }, [])
-  const handleRefresh = () => {
-    setRefreshing(true)
-    setTimeout(() => {
+  const handleRefresh = async () => {
+    try {
+      setRefreshing(true)
+      console.log("Refreshing chat rooms")
+      await fetchChatRooms()
+      console.log("Chat rooms refreshed")
+    } catch (error) {
+      console.error("Error refreshing chat rooms", error)
+    } finally {
       setRefreshing(false)
-    }, 2000)
+    }
   }
   async function fetchChatRooms() {
     try {
@@ -74,7 +80,7 @@ export default function Index() {
             href={{
               pathname: "/[chat]",
               params: {
-                chat: item.$id,
+                chat: item.$id || "",
               },
             }}
           >

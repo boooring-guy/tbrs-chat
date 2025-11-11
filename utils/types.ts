@@ -1,17 +1,17 @@
 // interfaces for the app DB
 
 interface ChatRoom {
-  $id: string
+  $id?: string
   title: string
-  description: string
-  roomColor: string
+  description?: string
+  roomColor?: string
   isPrivate: boolean
-  $sequence: number
-  $createdAt: string
-  $updatedAt: string
-  $permissions: string[]
-  $databaseId: string
-  $collectionId: string
+  $sequence?: number
+  $createdAt?: string
+  $updatedAt?: string
+  $permissions?: string[]
+  $databaseId?: string
+  $collectionId?: string
 }
 
 interface Message {
@@ -19,14 +19,14 @@ interface Message {
   senderId: string
   senderName: string
   senderPhoto: string
-  $id: string
-  $sequence: number
-  $createdAt: string
-  $updatedAt: string
-  $permissions: string[]
-  chatRoomId: ChatRoom
-  $databaseId: string
-  $collectionId: string
+  chatRoomId: string
+  $id?: string
+  $sequence?: number
+  $createdAt?: string
+  $updatedAt?: string
+  $permissions?: string[]
+  $databaseId?: string
+  $collectionId?: string
 }
 
 interface User {
